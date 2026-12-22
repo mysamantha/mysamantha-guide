@@ -180,26 +180,26 @@
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Website",
-          "icon": "globe",
-          "href": "https://mysamantha.ai"
-        },
-        {
-          "anchor": "Help",
-          "icon": "envelope",
-          "href": "mailto:help@mysamantha.ai"
-        }
-      ]
-    }
+    ]
   },
   "background": {
     "color": {
       "light": "#FFFFFF",
       "dark": "#000000"
     }
+  },
+  "navbar": {
+    "links": [
+      {
+        "icon": "globe",
+        "href": "https://mysamantha.ai",
+        "label": "Website"
+      },
+      {
+        "icon": "envelope",
+        "href": "mailto:help@mysamantha.ai",
+        "label": "Help"
+      }
+    ]
   }
 }

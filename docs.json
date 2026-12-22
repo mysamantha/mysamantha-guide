@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "MySamantha Guide",
   "colors": {
-    "primary": "#F97316",
-    "light": "#FB923C",
-    "dark": "#C2410C"
+    "primary": "#000000",
+    "light": "#FFFFFF",
+    "dark": "#262626"
   },
   "navigation": {
     "tabs": [
@@ -182,5 +182,11 @@
         ]
       }
     ]
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#000000"
+    }
   }
 }

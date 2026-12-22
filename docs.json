@@ -56,8 +56,7 @@
             "group": "Home",
             "pages": [
               "home/home-overview",
-              "home/personality-insights",
-              "untitled-page"
+              "home/personality-insights"
             ]
           },
           {
@@ -181,7 +180,21 @@
           }
         ]
       }
-    ]
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Website",
+          "icon": "globe",
+          "href": "https://mysamantha.ai"
+        },
+        {
+          "anchor": "Help",
+          "icon": "envelope",
+          "href": "mailto:help@mysamantha.ai"
+        }
+      ]
+    }
   },
   "background": {
     "color": {

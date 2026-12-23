@@ -7,8 +7,8 @@ description: "Workspace roles control what members can manage. Sharing settings 
 
 1. **Member:** Creates content and shares their own items.
 2. **Manager:** Can invite Members, manage Teams, view Insights, manage shared connections, and limit folder access.
-3. **Admin:** Can change settings, AI keys, spending limits, roles, domains, invite links, and Instructions. Admins can also remove members, view the audit log, and access billing.
-4. **Owner:** Handles payments, licenses, ownership transfers, workspace exports, and workspace deletion.
+3. **Admin:** Manages workspace settings, AI keys, spending limits, roles, domains, invite links, and Instructions. Admins can also remove members, view the audit log, and access billing.
+4. **Owner:** Manages payments, licenses, ownership transfers, workspace exports, and workspace deletion.
 
 ## **Invite and manage members**
 
@@ -16,25 +16,30 @@ description: "Workspace roles control what members can manage. Sharing settings 
 2. Revoke pending invitations.
 3. Turn the workspace invite link on or off, copy it, or reset it. People who join through it become Members. Join rules and member limits still apply.
 4. From a member’s menu, change their role, set a spending limit, transfer ownership, or remove them.
+5. Owners and Admins can find a **People** page under **Show all**. The **Access** tab on the Admin page, available through Search, shows what each role can do.
 
 ## **Teams**
 
 1. Owners, Admins, and Managers can create, rename, and delete Teams, and add people.
-2. A Team is a group for sharing, not a role. It gives no extra permissions.
-3. Notes include a Teams group. A note created in a Team’s space starts visible to that Team.
+2. Anyone in the workspace can open a team’s page. Other members can choose **Ask to join**. Owners, Admins, and Managers can approve or decline requests; after a decline, the person can ask again after 24 hours. 
+3. Notes and folders created in a team’s space are restricted to that team, which gets Editor access.
+
+<Note>
+  Owners and Admins can join a team directly.
+</Note>
 
 ## **Share content**
 
-1. Share notes, folders, To-do lists and sections, Projects, YouDos, Skills, and applets. Chats can’t be shared.
-2. Give people or Teams Viewer, Commenter, or Editor access. 
-3. The creator can control whether Editors can share. Shared items show who they’re shared with and whether they’re view-only.
-4. New top-level items are shared with the workspace as Viewer. The To-do Inbox stays private.
-5. Folder access carries through to its contents. Use **Limit access** to make a folder ignore its parent’s access.
+1. You can share notes, folders, To-do lists and sections, Projects, YouDos, Skills, applets, Library files, and collections with Viewer, Commenter, or Editor access.
+2. New top-level notes, folders, To-do lists, YouDos, Skills, and applets are shared with the workspace as Viewer. 
+3. The **Editors can share** switch is in **Sharing settings** in the Share dialog. It’s on by default, and the item’s creator, an Owner, or an Admin can change it.
+4. Chats can’t be shared with people or Teams, but **Share** can create a public link. In a workspace, an Owner or Admin must first enable **Allow public links** in **Workspace settings → General → Sharing**.
+5. Folder access carries through to its contents. In a folder’s Share dialog, the creator, a Manager, an Admin, or the Owner can use **Sharing settings → Limit access** to make a note folder or To-do list folder ignore its parent’s access. For more sharing details, see [Sharing and Folders](https://zemuria-1609c765.mintlify.site/workspaces/sharing-and-folders).
 
 ## **Remove a member or leave**
 
-1. Choose who receives their items. The Owner is the default; you can also share private items with everyone.
-2. Their connections and main workspace memory are deleted. Preferences and contacts remain stored but hidden. YouDos pause, Team access ends, and open project items become unassigned.
+1. When removing someone, choose who receives their items under **Hand their items to**. The Owner is selected by default. You can also choose **Also share their private items with everyone in [workspace]**. Those items become Viewer-accessible to everyone, except Library files and collections, which stay private.
+2. When a member leaves on their own, their items go to the Owner. Connections and main workspace memory are deleted; preferences and contacts remain stored but hidden. YouDos pause, Team access ends, and open Project items become unassigned. Workspace chats transfer with their other items; chats already in Trash are permanently deleted.
 3. The Owner must transfer ownership before leaving. Rejoining requires a new invitation.
 
 <Note>
